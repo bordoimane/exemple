@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liste de tâches</title>
+    <style>
+        .done {
+            text-decoration:line-through;
+            color: gray;
+        }
+        button {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ma liste de tâches</h1>
+
+     <input type="text" id="taskinput" placeholder="Entrez une tâche">
+
+     <button id="btnadd">Ajouter</button>
+
+     <ul id="tasklist"></ul>
+
+     <script src="dom.js"></script>
+</body>
+</html>
